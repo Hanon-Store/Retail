@@ -32,215 +32,44 @@
     {
       "id": "sweatshirts",
       "icon": "👘",
-      "name_ar": "بلوفرات",
-      "name_en": "Sweatshirts",
+      "name_ar": "هودي",
+      "name_en": "Sweatshirt ",
       "homeImg": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&q=80",
       "visible": true,
       "products": [
         {
-          "id": "sw1",
-          "name_ar": "بلوفر American Eagle أبيض",
-          "name_en": "American Eagle White Sweatshirt",
-          "desc_ar": "بلوفر American Eagle بخامة وافل مميزة",
-          "desc_en": "American Eagle waffle fabric sweatshirt",
+          "id": "p_1796048215823_hqtj",
+          "name_ar": "هودي سوسته 2 جرار ",
+          "name_en": "Sweatshirt ",
+          "desc_ar": "هودي ميلتون قطن اسفنجي بسوسته ",
+          "desc_en": "",
           "images": [
-            "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=800&q=80"
-          ],
-          "sizes": [
-            {
-              "label": "S",
-              "price": 550
-            },
-            {
-              "label": "M",
-              "price": 550
-            },
-            {
-              "label": "L",
-              "price": 580
-            },
-            {
-              "label": "XL",
-              "price": 620
-            },
-            {
-              "label": "XXL",
-              "price": 660
-            },
-            {
-              "label": "XXXL",
-              "price": 700
-            }
+            "https://hanon-store.github.io/Retail/assets/uploads/p_1796048215823_hqtj_1796050284205_nvm8.jpg",
+            "https://hanon-store.github.io/Retail/assets/uploads/p_1796048215823_hqtj_1796050287688_px21.jpg",
+            "https://hanon-store.github.io/Retail/assets/uploads/p_1796048215823_hqtj_1796050294692_e616.jpg"
           ],
           "colors": [
-            ""
-          ]
-        },
-        {
-          "id": "sw2",
-          "name_ar": "بلوفر American Eagle بيج",
-          "name_en": "American Eagle Beige Sweatshirt",
-          "desc_ar": "بلوفر American Eagle بلون بيج فاخر",
-          "desc_en": "American Eagle luxury beige sweatshirt",
-          "images": [
-            "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80"
+            "بني",
+            "اسود",
+            "رصاصي"
           ],
           "sizes": [
             {
               "label": "M",
-              "price": 550
+              "price": 675
             },
             {
               "label": "L",
-              "price": 580
+              "price": 675
             },
             {
               "label": "XL",
-              "price": 620
+              "price": 675
             },
             {
               "label": "XXL",
-              "price": 660
+              "price": 675
             }
-          ],
-          "colors": [
-            ""
-          ]
-        },
-        {
-          "id": "sw3",
-          "name_ar": "بلوفر American Eagle أسود",
-          "name_en": "American Eagle Black Sweatshirt",
-          "desc_ar": "بلوفر American Eagle بلون أسود أنيق",
-          "desc_en": "American Eagle elegant black sweatshirt",
-          "images": [
-            "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800&q=80"
-          ],
-          "sizes": [
-            {
-              "label": "S",
-              "price": 550
-            },
-            {
-              "label": "M",
-              "price": 550
-            },
-            {
-              "label": "L",
-              "price": 580
-            },
-            {
-              "label": "XL",
-              "price": 620
-            },
-            {
-              "label": "XXL",
-              "price": 660
-            },
-            {
-              "label": "XXXL",
-              "price": 700
-            }
-          ],
-          "colors": [
-            ""
-          ]
-        },
-        {
-          "id": "sw4",
-          "name_ar": "بلوفر Pullman بني",
-          "name_en": "Pullman Brown Sweater",
-          "desc_ar": "بلوفر Pullman بخامة صوف ناعمة",
-          "desc_en": "Pullman soft wool sweater",
-          "images": [
-            "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80"
-          ],
-          "sizes": [
-            {
-              "label": "M",
-              "price": 650
-            },
-            {
-              "label": "L",
-              "price": 680
-            },
-            {
-              "label": "XL",
-              "price": 720
-            },
-            {
-              "label": "XXL",
-              "price": 770
-            }
-          ],
-          "colors": [
-            ""
-          ]
-        },
-        {
-          "id": "sw5",
-          "name_ar": "بلوفر Pullman أسود",
-          "name_en": "Pullman Black Sweater",
-          "desc_ar": "بلوفر Pullman بلون أسود فاخر",
-          "desc_en": "Pullman luxury black sweater",
-          "images": [
-            "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800&q=80"
-          ],
-          "sizes": [
-            {
-              "label": "S",
-              "price": 650
-            },
-            {
-              "label": "M",
-              "price": 650
-            },
-            {
-              "label": "L",
-              "price": 680
-            },
-            {
-              "label": "XL",
-              "price": 720
-            },
-            {
-              "label": "XXL",
-              "price": 770
-            }
-          ],
-          "colors": [
-            ""
-          ]
-        },
-        {
-          "id": "sw6",
-          "name_ar": "بلوفر Pullman أخضر",
-          "name_en": "Pullman Green Sweater",
-          "desc_ar": "بلوفر Pullman بلون أخضر زيتي",
-          "desc_en": "Pullman olive green sweater",
-          "images": [
-            "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&q=80"
-          ],
-          "sizes": [
-            {
-              "label": "M",
-              "price": 680
-            },
-            {
-              "label": "L",
-              "price": 700
-            },
-            {
-              "label": "XL",
-              "price": 750
-            },
-            {
-              "label": "XXL",
-              "price": 800
-            }
-          ],
-          "colors": [
-            ""
           ]
         }
       ]
